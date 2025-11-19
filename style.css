@@ -1,0 +1,312 @@
+body{
+    margin: 0 auto;
+    background-color: #414141;
+}
+
+:root {
+    --color-bg-light: #ffffff;
+    --color-bg-soft: #efeffe;
+    --color-surface: #e0e0fc;
+
+    --color-primary-light: #c1c1f9;
+    --color-primary: #6363f1;
+    --color-primary-dark: #4c3df2;
+    --color-secondary: #8282f4;
+    --color-accent: #a1a1f7;
+
+    --color-text: #2a2a79;
+    --color-text-muted: #212165;
+    --color-text-invert: #ffffff;
+
+    --color-bg-dark: #171751;
+    --color-bg-darker: #0e0e3d;
+    --color-bg-black: #000000;
+
+    --color-purple-base-dark: #7928ff;
+    --color-purple-base-light: #a68cff;
+    --color-purple-text: #a78bfa;
+    --color-purple-text-hover: #c4b5fd;
+
+    --color-purple-button: #7c3aed;
+    --color-purple-button-hover: #8b5cf6;
+    --color-purple-button-active: #623ea0;
+}
+
+.user-profile{
+    max-width: 1248px;
+    padding: 40px 24px;
+    margin:  0 auto;
+    display: flex;
+    gap: 50px;
+    aside{
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        padding: 32px 24px;
+        background-color: #00000029;
+        border-radius: 20px;
+        .box{
+            width: 224px;
+            padding: 19px 12px;
+            background-color: #00000035;
+            display: flex;
+            border-radius: 20px;
+            color: white;
+            .item{
+                font-size: 20px;
+            }
+            .item-wrap{
+                display: flex;
+                flex-direction: column;
+                gap: 4px;
+                .item-w{
+                    .heading{
+                        font-size: 17px;
+                        font-weight: 500;
+                    }
+                    .text{
+                        font-weight: 300;
+                        font-size: 14px;
+                        li{
+                            margin-left: 20px;
+                        }    
+                    }
+                }
+            }
+        }
+        .spec-box{
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            .logo{
+                width: 80px;
+                height: 80px;
+                background-image: url(86aa35b76780deeed64727cae329a4cf.jpg);
+                background-size: cover;
+                border-radius: 50%;
+            }
+            .user-info{
+                display: flex;
+                flex-direction: column;
+                gap: 4px;
+                
+            }
+        }
+    }
+    .content-wrap{
+        width: 850px;
+        height: 100vh;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        .hero-section{
+            position: relative;
+            .button-1{
+                position: absolute;
+                bottom: 25px;
+                right: 234px;
+                background-image: url(button1.svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                width: 150px;
+                height: 40px;
+                text-align: center;
+                align-content: center;
+                color: #FFFFFF;
+                font-size: 20px;
+            }
+            .button-2{
+                position: absolute;
+                bottom: 25px;
+                right: 64px;
+                background-image: url(button2.svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                width: 150px;
+                height: 40px;
+                text-align: center;
+                align-content: center;
+                color: #FFFFFF;
+                font-size: 20px;
+            }
+        }
+        .section-1{
+            color: #FFFFFF;
+            font-size: 20px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            .description{
+                font-size: 24px;
+            }
+        }
+        .section-2{
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            .heading{
+                font-size: 24px;
+                color: #FFFFFF;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
+            .project-wrap{
+                height: 280px;
+                width: 850px;
+                background-image: url(blur.png);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+            }
+        }
+        .section-3{
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            .heading{
+                font-size: 24px;
+                color: #FFFFFF;
+            }
+            .sec-3-wrap{
+                width: 850px;
+                height: 466px;
+                background-image: url(blur-2.svg);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                .preview-wrap{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                    padding: 51px 85px;
+                    .preview-box{
+                        padding: 0 20px;
+                        display: flex;
+                        flex-direction: row;
+                        /* align-content: center; */
+                        align-items: center;
+                        gap: 40px;
+                        .box-out,.box-act{
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                        }
+                        .box-out{
+                            height: 184px;
+                            width: 155px;
+                            border-radius: 35px;
+                            background-color: #66665F;
+                            display: flex;
+                            flex-direction: column;
+                            gap: 19px;
+                            .hero-item{
+                                display: flex;
+                                flex-direction: column;
+                                gap: 13px;
+                                .logo{
+                                    width: 52px;
+                                    height: 52px;
+                                    background-image: url(86aa35b76780deeed64727cae329a4cf.jpg);
+                                    background-size: cover;
+                                    border-radius: 50%;
+                                }
+                                .rate-box{
+                                }
+                            }
+                            .text{
+                                display: flex;
+                                flex-direction: column;
+                                gap: 20px;
+                                .t-1{
+                                    font-size: 9px;
+                                    color: #FFFFFF;
+                                }
+                                .t-2{
+                                    display: flex;
+                                    flex-direction: column;
+                                    gap: 0;
+                                    text-align: center;
+                                    .t-2-1{
+                                        font-size: 9px;
+                                        color: #FFFFFF;
+                                    }
+                                    .t-2-2{
+                                        font-size: 5px;
+                                        color: #FFFFFF;
+                                    }
+                                }
+                            }
+                        }
+                        .box-act{
+                            height: 340px;
+                            width: 250px;
+                            background-color: #41415856;
+                            border-radius: 35px;
+                            display: flex;
+                            flex-direction: column;
+                            gap: 19px;
+                            .hero-item{
+                                display: flex;
+                                flex-direction: column;
+                                gap: 13px;
+                                .logo{
+                                    width: 108px;
+                                    height: 108px;
+                                    background-image: url(86aa35b76780deeed64727cae329a4cf.jpg);
+                                    background-size: cover;
+                                    border-radius: 50%;
+                                }
+                                .rate-box{
+                                    /* Nho doi lai rate! */
+                                }
+                            }
+                            .text{
+                                display: flex;
+                                flex-direction: column;
+                                gap: 32px;
+                                .t-1{
+                                    font-size: 18px;
+                                    color: #FFFFFF;
+                                }
+                                .t-2{
+                                    display: flex;
+                                    flex-direction: column;
+                                    gap: 0;
+                                    text-align: center;
+                                    .t-2-1{
+                                        font-size: 18px;
+                                        color: #FFFFFF;
+                                    }
+                                    .t-2-2{
+                                        font-size: 10px;
+                                        color: #FFFFFF;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .dot-wrap{
+                        display: flex;
+                        gap: 11px;
+                        justify-content: center;
+                        .dot{
+                            width: 12px;
+                            height: 12px;
+                            border-radius: 50%;
+                            background-color: #D9D9D9;
+                        }
+                        .act-dot{
+                            background-color: #4F4B4B;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
